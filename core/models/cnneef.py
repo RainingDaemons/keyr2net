@@ -1,15 +1,3 @@
-"""
-@Date         : 14-10-2025
-@Author       : Felipe Gutiérrez Carilao
-@Affiliation  : Universidad Andrés Bello
-@Email        : f.gutierrezcarilao@uandresbello.edu
-@Module       : core/models
-@File         : cnneef.py
-
-@Credits      : Code adapted from "End-to-End Musical Key Estimation Using a Convolutional Neural Network"
-@URL          : https://arxiv.org/abs/1706.02921
-"""
-
 import torch.nn as nn
 import torch.nn.functional as F
 

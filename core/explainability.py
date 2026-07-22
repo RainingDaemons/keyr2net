@@ -1,12 +1,3 @@
-"""
-@Date         : 01-12-2025
-@Author       : Felipe Gutiérrez Carilao
-@Affiliation  : Universidad Andrés Bello
-@Email        : f.gutierrezcarilao@uandresbello.edu
-@Module       : core
-@File         : explainability.py
-"""
-
 from termcolor import colored
 
 from modules.load_dataset import LoadDataset

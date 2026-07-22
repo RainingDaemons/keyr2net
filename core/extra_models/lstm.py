@@ -1,12 +1,3 @@
-"""
-@Date         : 13-11-2025
-@Author       : Felipe Gutiérrez Carilao
-@Affiliation  : Universidad Andrés Bello
-@Email        : f.gutierrezcarilao@uandresbello.edu
-@Module       : core/extra_models
-@File         : lstm.py
-"""
-
 import torch
 import torch.nn as nn
 import torch.nn.functional as F

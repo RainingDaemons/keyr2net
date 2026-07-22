@@ -1,12 +1,3 @@
-"""
-@Date         : 24-11-2025
-@Author       : Felipe Gutiérrez Carilao
-@Affiliation  : Universidad Andrés Bello
-@Email        : f.gutierrezcarilao@uandresbello.edu
-@Module       : core/modules
-@File         : cleanup.py
-"""
-
 import os
 import shutil
 

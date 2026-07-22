@@ -1,15 +1,3 @@
-"""
-@Date         : 18-11-2025
-@Author       : Felipe Gutiérrez Carilao
-@Affiliation  : Universidad Andrés Bello
-@Email        : f.gutierrezcarilao@uandresbello.edu
-@Module       : core/models
-@File         : ast.py
-
-@Credits      : Code adapted from "AST: Audio Spectrogram Transformer"
-@URL          : https://arxiv.org/abs/2104.01778
-"""
-
 import torch
 import torch.nn as nn
 import torch.nn.functional as F

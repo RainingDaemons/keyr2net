@@ -1,7 +1,5 @@
 # KeyR2Net: Una nueva arquitectura neuronal para la estimación de claves musicales
 
-Este proyecto fue realizado dentro de mi tesis de pregado para optar al título de Ingeniero Civil Informático.
-
 ## Objetivos
 
 Desarrollar un modelo de aprendizaje automático para la tarea de estimación de claves musicales que tenga una precisión comparable a modelos del estado del arte como son ResNet50, CNN14 y CNN-EFF.

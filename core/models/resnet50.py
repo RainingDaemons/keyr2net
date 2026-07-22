@@ -1,15 +1,3 @@
-"""
-@Date         : 14-10-2025
-@Author       : Felipe Gutiérrez Carilao
-@Affiliation  : Universidad Andrés Bello
-@Email        : f.gutierrezcarilao@uandresbello.edu
-@Module       : core/models
-@File         : resnet50.py
-
-@Credits      : Implemented using Torchvision Pretrained ResNet50 model, based in original paper "Deep Residual Learning for Image Recognition"
-@URL          : https://arxiv.org/abs/1512.03385
-"""
-
 import torch.nn as nn
 import torchvision.models as models
 

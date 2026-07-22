@@ -1,12 +1,3 @@
-"""
-@Date         : 18-11-2025
-@Author       : Felipe Gutiérrez Carilao
-@Affiliation  : Universidad Andrés Bello
-@Email        : f.gutierrezcarilao@uandresbello.edu
-@Module       : analysis
-@File         : generate_dataset.py
-"""
-
 from termcolor import colored
 
 from dataset_logspec import DatasetLOGSPEC

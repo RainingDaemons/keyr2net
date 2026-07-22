@@ -1,12 +1,3 @@
-"""
-@Date         : 14-10-2025
-@Author       : Felipe Gutiérrez Carilao
-@Affiliation  : Universidad Andrés Bello
-@Email        : f.gutierrezcarilao@uandresbello.edu
-@Module       : analysis
-@File         : dataset_logspec.py
-"""
-
 import pandas as pd
 import librosa
 import numpy as np

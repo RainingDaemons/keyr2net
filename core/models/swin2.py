@@ -1,15 +1,3 @@
-"""
-@Date         : 18-11-2025
-@Author       : Felipe Gutiérrez Carilao
-@Affiliation  : Universidad Andrés Bello
-@Email        : f.gutierrezcarilao@uandresbello.edu
-@Module       : core/models
-@File         : swin2.py
-
-@Credits      : Code adapted from "Swin Transformer V2: Scaling Up Capacity and Resolution"
-@URL          : https://arxiv.org/abs/2111.09883
-"""
-
 import torch
 import torch.nn as nn
 import torch.nn.functional as F

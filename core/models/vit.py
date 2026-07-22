@@ -1,15 +1,3 @@
-"""
-@Date         : 18-11-2025
-@Author       : Felipe Gutiérrez Carilao
-@Affiliation  : Universidad Andrés Bello
-@Email        : f.gutierrezcarilao@uandresbello.edu
-@Module       : core/models
-@File         : vit.py
-
-@Credits      : Code adapted from "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale"
-@URL          : https://arxiv.org/abs/2010.11929
-"""
-
 import math
 import torch
 import torch.nn as nn

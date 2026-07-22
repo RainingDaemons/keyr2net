@@ -1,12 +1,3 @@
-"""
-@Date         : 18-11-2025
-@Author       : Felipe Gutiérrez Carilao
-@Affiliation  : Universidad Andrés Bello
-@Email        : f.gutierrezcarilao@uandresbello.edu
-@Module       : analysis
-@File         : utils.py
-"""
-
 import os
 import torch
 from termcolor import colored

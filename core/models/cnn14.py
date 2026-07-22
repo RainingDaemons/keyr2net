@@ -1,15 +1,3 @@
-"""
-@Date         : 14-10-2025
-@Author       : Felipe Gutiérrez Carilao
-@Affiliation  : Universidad Andrés Bello
-@Email        : f.gutierrezcarilao@uandresbello.edu
-@Module       : core/models
-@File         : cnn14.py
-
-@Credits      : Code adapted from "PANNs: Large-Scale Pretrained Audio Neural Networks for Audio Pattern Recognition"
-@URL          : https://arxiv.org/abs/1912.10211
-"""
-
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
